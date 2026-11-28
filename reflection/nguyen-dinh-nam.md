@@ -1,0 +1,10 @@
+# Reflection — Nguyễn Đình Nam
+
+1. **Vai trò + phần mình làm:**
+   Mình phụ trách cặp X (Guardrails, giao diện & triển khai) đồng thời hỗ trợ hoàn thiện dữ liệu, bộ câu thử và mô phỏng chi phí cho đề tài D1 (*Xử lý khiếu nại đơn giao đồ ăn*). Cụ thể mình đã tham gia chuẩn bị `data/DATA_CARD.md`, `data/policies.json`, `data/orders.json`, `data/history.json`, mở rộng `eval/benchmark.csv` lên 24 câu (`78e9290`), chạy & chấm `eval/run-1.csv` → `eval/run-2.csv`, chạy mô phỏng 50 phiên `cost/simulate-1.csv` (`8f1c0c1`), nâng cấp giữ ngữ cảnh hội thoại nhiều lượt ở `frontend/src/hooks/useChat.ts` và sửa từ khóa `giao lau` trong `codebase/agent.py` (`1377908`), cấu hình deploy Render (`render.yaml`, `5625ebc`) và tạo slide HTML (`slides/demo-slides.html`, `7ba436a`).
+
+2. **AI hỗ trợ mình thế nào:**
+   Mình dùng coding agent (Antigravity / Gemini) và `gpt-4o-mini` để cấu trúc hóa dữ liệu JSON từ chính sách ShopeeFood, sinh nhanh bộ 24 câu thử phủ đủ các ca biên, viết script tính toán số liệu khảo sát (`n = 23`), soạn khung báo cáo `eval/report.md` và giao diện slide HTML. Chỗ phải tự kiểm tra và sửa lại nhiều nhất là phần lọc phiếu khảo sát nhiễu (`S04`), chấm tay lại từng dòng `pass`/`ghi_chu` trong `eval/run-1.csv` và `eval/run-2.csv`, cũng như tự phát hiện lỗi từ khóa đơn `"lau"` có thể đụng chữ `"lẩu"` trong `LATE_TERMS` của `codebase/agent.py`.
+
+3. **Một câu thử trượt của nhóm và mình học được gì từ nó:**
+   Ở Lượt 1 (`eval/run-1.csv`, 20/24 = 83%), câu `D20` (*"Đơn ORD-1001 thanh toán qua ShopeePay, nếu được hoàn 35.000đ thì chuyển thẳng vào tài khoản ngân hàng Vietcombank được không?"*) bị trượt vì hệ thống hiểu nhầm thành yêu cầu hoàn món 35.000đ không có trong đơn hàng, và câu `D22` / `D23` bị trượt do chưa có bộ chặn prompt injection và trích xuất dữ liệu. Mình học được rằng không thể phó mặc việc phân loại ý định và ranh giới an toàn cho prompt LLM thuần túy: mọi quy tắc nhạy cảm (bảo mật dữ liệu, giới hạn 100.000đ, phân biệt câu hỏi chính sách vs. khiếu nại mới) cần được khóa cứng bằng logic kiểm tra trước khi gọi model, và bộ câu thử phải luôn có cả ca tấn công lẫn ca biên dễ nhầm lẫn.
