@@ -11,10 +11,10 @@
 
 | STT | Họ và tên | Mã học viên | Vai trò | Phần việc chính |
 |---|---|---|---|---|
-| 1 | Trần Quang Hà | 2A202603962 | Đội trưởng | Nộp checkpoint · pain → impact (spec §1–§2), đào review · cặp Y: câu thử, metric |
-| 2 | Đoàn Trí Hùng | 2A202603959 | Thành viên | Cặp X: khung bản chạy thử, công cụ tra đơn / chính sách, nối model (codebase/) |
-| 3 | Ngô Minh Cương | 2A202603954 | Thành viên | Cặp Y: data giả, data card, bộ câu thử, mô phỏng chi phí (data/, eval/, cost/) |
-| 4 | Nguyễn Đình Nam | 2A202603797 | Thành viên | Cặp X: kiểm hạn mức bằng code, chặn rủi ro, trace (codebase/) |
+| 1 | Trần Quang Hà | 2A202603962 | Đội trưởng | Nộp checkpoint · Pain → Impact (`spec.md`), bằng chứng (`n=23`, 300 review) · fix link UI, chấm chéo, video & xuất PDF slide |
+| 2 | Đoàn Trí Hùng | 2A202603959 | Thành viên | Khung CP1–CP2 (`canvas.md`, `hypothesis.md`, `create_form.gs`, `README.md`) · giao diện React (`frontend/`) & server chat (`codebase/app.py`) |
+| 3 | Ngô Minh Cương | 2A202603954 | Thành viên | AI Core & Guardrail (`codebase/ai.py`, `tools.py`, `agent.py`, ADR 0001) · Quick Demo UI (`quickCases.ts`) |
+| 4 | Nguyễn Đình Nam | 2A202603797 | Thành viên | Data (`data/`), `eval/` (24 câu, Lượt 1→2), `cost/` (50 phiên) · nâng cấp `AI-02`, ngữ cảnh chat, `render.yaml` & `slides/demo-slides.html` |
 
 **Quy tắc điền**
 - **Lớp:** `L3A` hoặc `L3B`. **Track:** một chữ `A` (EdTech), `B` (Y tế), `C` (Du lịch), `D` (Thương mại điện tử), `E` (Tài chính) hoặc `F` (Làn khác). **Link repo:** link GitHub công khai của nhóm.

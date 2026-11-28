@@ -117,7 +117,7 @@ flowchart LR
 - Ai có thể bị hại nếu AI sai, và nhóm chặn thế nào: Quán/sàn bị thiệt hại tài chính nếu hoàn nhầm (chặn bằng kiểm tra ngưỡng cứng 100k/50k/30p/3 lần/tháng); khách hàng bị nguy hiểm sức khỏe nếu ca ngộ độc bị xử lý qua loa (chặn bằng bắt buộc escalate CSKH cấp cao).
 
 ## §10. Phân công & changelog
-- Phân công có tên (theo chặng, chia cặp — guide "Cách chia việc"): Trần Quang Hà (Lead · bằng chứng, spec, slide & video) · Đoàn Trí Hùng (Cặp X · AI Core & Backend tools) · Nguyễn Đình Nam (Cặp X · Guardrails, Frontend UI & trace) · Ngô Minh Cương (Cặp Y · Data, Eval & Cost simulation).
+- Phân công có tên: Trần Quang Hà (Đội trưởng · nộp checkpoint, Pain → Impact `spec.md` §1–§2, bằng chứng khảo sát `n=23` & đào `300` review, fix link UI `MessageBubble.tsx`, chấm chéo 5 mẫu, video & xuất `demo-slides.pdf`) · Đoàn Trí Hùng (`canvas.md`, `hypothesis.md`, script Google Form `create_form.gs`, `README.md`, giao diện React `frontend/` & `codebase/app.py`) · Ngô Minh Cương (AI Core & Guardrail `codebase/ai.py`, `tools.py`, `agent.py`, ADR 0001 & Quick Demo UI `quickCases.ts`) · Nguyễn Đình Nam (`data/`, `eval/` 24 câu & Lượt 1→2, `cost/` 50 phiên, nâng cấp `AI-02` ngữ cảnh `need_info`, `render.yaml` & dựng `slides/demo-slides.html`).
 - Dùng AI vào việc gì (2–3 dòng; chi tiết `docs/ai-usage.md`): Nhóm dùng AI (coding agent & LLM) để hỗ trợ cấu trúc hóa chính sách, sinh dữ liệu giả lập có kiểm soát, viết bộ khung code/test và đánh giá câu trả lời; thành viên nhóm tự kiểm tra chéo số liệu khảo sát, ngưỡng chặn rủi ro và chấm thủ công `eval/run-*.csv`.
 - Nhật ký thay đổi — **mọi thay đổi sau CP2 19:30 Thứ Sáu 27/11 phải có dòng ở đây**:
 
@@ -141,4 +141,7 @@ flowchart LR
 
 | Thời điểm | Đổi gì | Vì sao |
 |---|---|---|
-|  |  |  |
+| 28/11 21:20 | Bổ sung reflection cá nhân của Ngô Minh Cương (`reflection/ngominhcuong.md`) | Hoàn thiện yêu cầu reflection cá nhân trước 23:59 (PR #11) |
+| 28/11 21:50 | Bổ sung reflection cá nhân của Trần Quang Hà (`reflection/tranquangha.md`) | Hoàn thiện yêu cầu reflection cá nhân theo đúng lịch sử commit thực tế (PR #12) |
+| 28/11 21:52 | Bổ sung reflection cá nhân của Nguyễn Đình Nam (`reflection/nguyen-dinh-nam.md`) | Hoàn thiện yêu cầu reflection cá nhân khớp với lịch sử commit thực tế (`e36923b`) |
+| 28/11 22:06 | Đồng bộ phân công thực tế của 4 thành viên trong `TEAMS.md`, `spec.md` §10, `docs/ai-usage.md` và `slides/outline.md` | Đảm bảo phân công trên toàn repo khớp 100% với `reflection/*.md` và lịch sử commit của từng người trước 23:59 |

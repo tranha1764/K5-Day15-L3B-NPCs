@@ -20,8 +20,8 @@ Ai nói trang nào (mỗi người ≥1 phần):
 
 | Trang | Người nói |
 |---|---|
-| Trang bìa + Trang 1 (Người dùng & pain) + Trang 2 (Vì sao chọn bài này) | Trần Quang Hà *(Lead · Pain, Evidence & Spec)* |
-| Trang 3 (Giải pháp & kiến trúc) | Đoàn Trí Hùng *(AI Core & Tools)* |
-| Trang 4 (Demo live & sản phẩm Web) | Nguyễn Đình Nam *(Guardrails & Frontend)* |
-| Trang 5 (Đánh giá thế nào) + Trang 6 (Chi phí khi dùng thật) | Ngô Minh Cương *(Data, Eval & Cost)* |
+| Trang bìa + Trang 1 (Người dùng & pain) + Trang 2 (Vì sao chọn bài này) | Trần Quang Hà *(Lead · Pain, Evidence, Spec & Slides)* |
+| Trang 3 (Giải pháp & kiến trúc) | Ngô Minh Cương *(AI Core, Guardrails & ADR)* |
+| Trang 4 (Demo live & sản phẩm Web) | Đoàn Trí Hùng *(React Frontend UI & Server `app.py`)* |
+| Trang 5 (Đánh giá thế nào) + Trang 6 (Chi phí khi dùng thật) | Nguyễn Đình Nam *(Data, Eval 24 câu, Cost 50 phiên & Slide HTML)* |
 | Trang 7 (Kết luận) + Trang 8 (Nếu có thêm 1 tuần) + Điều phối Q&A | Trần Quang Hà *(cả nhóm cùng trả lời câu hỏi phần mình)* |
